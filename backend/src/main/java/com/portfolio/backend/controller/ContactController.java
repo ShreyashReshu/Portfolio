@@ -8,7 +8,7 @@ import org.springframework.web.bind.annotation.*;
 
 @RestController
 @RequestMapping("/api/contact")
-@CrossOrigin(origins = "http://localhost:3000") // Allow Next.js frontend
+@CrossOrigin(origins = "*") // Allow any frontend (Vercel/Localhost)
 public class ContactController {
 
     @Autowired

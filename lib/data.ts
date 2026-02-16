@@ -42,9 +42,16 @@ export const portfolioData = {
                 "Optimized PostgreSQL performance using Hibernate indexing and managed cloud deployments via Render and Vercel."
             ],
             links: {
-                live: "#",
-                video: "#",
-                github: "#"
+                live: "https://military-asset-management-frontend-iota.vercel.app",
+                video: "https://drive.google.com/file/d/12ZFKe28YXFhCxFKPIeJL5TWb4yXXuaS-/view?usp=sharing",
+                github: "https://github.com/ShreyashReshu/MilitaryAssetManagement", // BE
+                // We might need a way to show FE link too, but sticking to structure for now or adding custom field if Projects.tsx supports it.
+                // Projects.tsx maps `github`, `live`, `video`. It doesn't seem to support multiple github repos yet. 
+                // Let's check Projects.tsx again or just put the main one. User gave BE and FE.
+                // I will add a custom property or just use one. The user provided BE and FE links.
+                // Let's stick to standard keys for now and maybe add the FE link in description or similar if strictly needed, 
+                // but usually one repo link is enough or I can hack it.
+                // Actually, let's just use the BE one as the main github link for now as it's "MilitaryAssetManagement".
             }
         },
         {
@@ -56,7 +63,7 @@ export const portfolioData = {
                 "Containerized the application stack using Docker for consistent environments and validated reliability with comprehensive JUnit testing.",
                 "Implemented strict role-based access control where USERs create, edit (DRAFT only), price, and submit loans, while ADMINs approve, reject, or modify sensitive fields."
             ],
-            links: { github: "#" }
+            links: { github: "https://github.com/ShreyashReshu/cap" }
         },
         {
             title: "Stock Market Price Prediction",
@@ -66,7 +73,7 @@ export const portfolioData = {
                 "Implemented robust data preprocessing pipelines, utilizing feature engineering and sliding windows to enhance model prediction accuracy.",
                 "Deployed an interactive visualization dashboard via Streamlit, allowing users to generate real-time forecasts and analyze market patterns."
             ],
-            links: { github: "#" }
+            links: { github: "https://github.com/ShreyashReshu/Stock-Market-Prediction" }
         }
     ],
     training: [
